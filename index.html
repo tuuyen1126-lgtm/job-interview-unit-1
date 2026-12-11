@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Unit 1 Review – Job Interview</title>
+<meta name="claude:search" content="Interactive English review page for pre-intermediate students on job interview vocabulary and giving advice (You should, It is a good idea to, Remember to). Students read 10 key words with Vietnamese meanings, study advice sentences, then do four short quizzes and see a score summary. Looks like a flashcard and quiz app with a teal and navy theme.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4f9f9;--card:#fff;--ink:#17283b;--mut:#5f6b7a;--teal:#1b8a8f;--navy:#1f3a5f;--lt:#e6f3f4;--ok:#1a8f4c;--okbg:#e3f6ea;--bad:#c0392b;--badbg:#fbe9e7;--bd:#cfe0e2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a24;--card:#17283a;--ink:#e8f0f5;--mut:#9fb0bf;--teal:#4cc3c8;--navy:#8fb4e3;--lt:#1d3646;--ok:#5fd68c;--okbg:#17382a;--bad:#ff8a7a;--badbg:#3d201d;--bd:#2c4357}}
+:root[data-theme="dark"]{--bg:#0f1a24;--card:#17283a;--ink:#e8f0f5;--mut:#9fb0bf;--teal:#4cc3c8;--navy:#8fb4e3;--lt:#1d3646;--ok:#5fd68c;--okbg:#17382a;--bad:#ff8a7a;--badbg:#3d201d;--bd:#2c4357}
+html{color-scheme:light dark;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Calibri,"Segoe UI",system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:14px}
+header{background:var(--teal);color:#fff;border-radius:14px;padding:16px 18px;margin-bottom:12px}
+header h1{margin:0;font-size:22px}header p{margin:2px 0 0;font-size:14px;opacity:.9}
+nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:8px}
+nav button{flex:none;border:1px solid var(--bd);background:var(--card);color:var(--ink);padding:8px 12px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
+nav button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) nav button.on{color:#0f1a24}}
+:root[data-theme="dark"] nav button.on{color:#0f1a24}
+nav button.done::after{content:" ✓";color:var(--ok)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.hint{color:var(--mut);font-size:14px;margin:0 0 10px}
+.w{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.w h3{margin:0;font-size:18px;color:var(--navy)}.w .vi{font-weight:700;color:var(--teal)}
+.w .ex{font-size:14px;color:var(--mut);font-style:italic}
+.say{border:0;background:var(--lt);color:var(--teal);border-radius:50%;width:38px;height:38px;font-size:17px;cursor:pointer;flex:none}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.st{background:var(--lt);border-radius:10px;padding:10px 12px}
+.st b{color:var(--navy);display:block;margin-bottom:4px}
+.st p{margin:4px 0;font-size:15px}
+mark{background:none;color:var(--teal);font-weight:700}
+.q{font-size:18px;margin:6px 0 12px}
+.opt{display:block;width:100%;text-align:left;border:2px solid var(--bd);background:var(--card);color:var(--ink);border-radius:10px;padding:10px 12px;margin-bottom:8px;font:inherit;cursor:pointer}
+.opt:hover{border-color:var(--teal)}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}.opt.no{border-color:var(--bad);background:var(--badbg)}
+.bar{height:8px;background:var(--lt);border-radius:9px;overflow:hidden;margin-bottom:10px}.bar i{display:block;height:100%;background:var(--teal)}
+.btn{border:0;background:var(--navy);color:#fff;padding:10px 18px;border-radius:10px;font:inherit;font-weight:700;cursor:pointer}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{color:#0f1a24}}
+:root[data-theme="dark"] .btn{color:#0f1a24}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+input{font:inherit;padding:9px 12px;border:2px solid var(--bd);border-radius:10px;background:var(--card);color:var(--ink);width:100%;max-width:300px}
+.big{font-size:38px;font-weight:700;color:var(--teal)}
+table{width:100%;border-collapse:collapse}td{padding:6px 4px;border-bottom:1px solid var(--bd)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>Unit 1 Review – Job Interview</h1><p>Vocabulary + giving advice · Pre-intermediate</p></header>
+<nav id="nav"></nav>
+<main id="main"></main>
+<p id="rep" class="hint" style="text-align:center;margin-top:14px"></p>
+</div>
+<script>
+var W=[
+["research the company","tìm hiểu công ty","I research the company first."],
+["prepare answers","chuẩn bị câu trả lời","Prepare answers for common questions."],
+["resume","hồ sơ xin việc (CV)","Bring two copies of your resume."],
+["professional clothing","trang phục chuyên nghiệp","Wear professional clothing."],
+["plan your route","lên kế hoạch lộ trình","Plan your route to arrive early."],
+["educational background","trình độ học vấn","My educational background is in business."],
+["work experience","kinh nghiệm làm việc","I have two years of work experience."],
+["key achievements","thành tựu chính","My key achievement is a school award."],
+["career goals","mục tiêu nghề nghiệp","My career goal is to be a manager."],
+["strengths","điểm mạnh","My strength is teamwork."]];
+var G=[
+["You should + verb",["You should <mark>research the company</mark>.","You should <mark>prepare answers</mark> for common questions.","You should <mark>plan your route</mark>."]],
+["It is a good idea to + verb",["It is a good idea to <mark>bring</mark> extra copies of your resume.","It is a good idea to <mark>arrive</mark> early.","It is a good idea to <mark>practice</mark> speaking."]],
+["Remember to + verb",["Remember to <mark>wear</mark> professional clothing.","Remember to <mark>get</mark> enough rest.","Remember to <mark>smile</mark> and be polite."]]];
+var VG=["Bạn nên… (lời khuyên chung, dùng được mọi lúc)","Nên… thì tốt / là ý hay (nhẹ nhàng, lịch sự hơn)","Nhớ… nhé (nhắc nhở việc cần làm)"];
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function mk(q,c,w,say){return{q:q,o:sh([c].concat(w)),a:c,say:say}}
+function pick(arr,not,n){return sh(arr.filter(function(x){return x!==not})).slice(0,n)}
+var EN=W.map(function(x){return x[0]}),VI=W.map(function(x){return x[1]});
+var Q1=W.map(function(x){return mk("What does “"+x[0]+"” mean?",x[1],pick(VI,x[1],3),x[0])});
+var gap=[["Before the interview, ____ to learn about its products and values.",0],["Bring extra copies of your ____.",2],["Wear ____ to make a good first impression.",3],["____ so you can arrive early and not be late.",4],["“Where did you study?” – This is about your ____.",5],["“What jobs have you done?” – This is about your ____.",6],["Awards and successful projects are your ____.",7],["“Where do you see yourself in five years?” – This is about your ____.",8],["Teamwork and good communication are your ____.",9],["Always ____ for “Tell me about yourself”.",1]];
+var Q2=gap.map(function(g){return mk(g[0],EN[g[1]],pick(EN,EN[g[1]],3))});
+var Q3=[["You should ____ the company first.","research",["researching","to research"]],["It is a good idea to ____ extra copies of your resume.","bring",["bringing","brings"]],["Remember to ____ professional clothing.","wear",["wearing","wears"]],["You should ____ your route.","plan",["planning","to plan"]],["It is a good idea ____ answers for common questions.","to prepare",["prepare","preparing"]],["Remember ____ enough sleep the night before.","to get",["get","getting"]],["You ____ arrive early.","should",["should to","must to"]],["You should not ____ late.","be",["being","to be"]]].map(function(x){return mk(x[0],x[1],x[2])});
+var Q4=[["Your friend has an interview tomorrow. He does not know the company.","You should research the company tonight.",["You should wear a T-shirt.","It is a good idea to arrive late."]],["Your friend lives far from the interview place.","Remember to plan your route.",["You should stay at home.","It is a good idea to forget your resume."]],["Your friend feels nervous about the common questions.","It is a good idea to prepare answers and practice.",["You should not speak at all.","Remember to leave your resume at home."]],["Your friend has an interview at 8 a.m.","Remember to get enough rest the night before.",["You should stay up all night.","It is a good idea to wear a T-shirt."]],["Your friend wants to look organized.","You should bring extra copies of your resume.",["Remember to come without any papers.","You should not prepare anything."]]].map(function(x){return mk(x[0],x[1],x[2])});
+var QS=[["Quiz 1","Word → meaning",Q1],["Quiz 2","Complete the sentence",Q2],["Quiz 3","Advice grammar",Q3],["Quiz 4","Best advice",Q4]];
+var SHEET_URL="https://script.google.com/macros/s/AKfycbyGU60uZRh14dIvRt5ht5gn5oN2dh1SAbUJgnSkYaLHLUYqQzeRdkuaQHmy1dHREVPXbA/exec";/* paste the Apps Script web app URL here */
+var S={started:false,run:[0,0,0,0],sid:Date.now().toString(36)+Math.random().toString(36).slice(2,6),tab:"words",name:"",qi:[0,0,0,0],sc:[0,0,0,0],fin:[false,false,false,false],ans:null};
+function say(t){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
+function nav(){var t=[["words","Words"],["advice","Advice"],["0","Quiz 1"],["1","Quiz 2"],["2","Quiz 3"],["3","Quiz 4"],["res","Results"]];
+ document.getElementById("nav").innerHTML=t.map(function(x){var d=(x[0]>="0"&&x[0]<="3"&&S.fin[+x[0]])?" done":"";return'<button class="'+(S.tab==x[0]?"on":"")+d+'" data-t="'+x[0]+'">'+x[1]+"</button>"}).join("")}
+function send(k){if(!SHEET_URL)return;var n=S.qi[k]+1,t=QS[k][2].length;try{fetch(SHEET_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({key:S.sid+"-"+k+"-"+S.run[k],name:S.name,quiz:QS[k][0]+" – "+QS[k][1],score:S.sc[k],answered:n,total:t,status:n>=t?"Done":"In progress"})})}catch(e){}}
+function join(){if(!SHEET_URL)return;try{fetch(SHEET_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({key:S.sid+"-start",name:S.name,quiz:"Opened the page",score:0,answered:0,total:0,status:"Started"})})}catch(e){}}
+function view(){var m=document.getElementById("main"),h="";
+ if(!S.started){document.getElementById("nav").innerHTML="";m.innerHTML='<div class="card"><p class="hint">Enter your name to start.</p><input id="nm" placeholder="Your full name" autocomplete="name"><p></p><button class="btn" data-go="1">Start</button></div>';return}
+ nav();
+ if(S.tab=="words"){h='<p class="hint">Read each word. Tap the speaker to listen and repeat.</p>'+W.map(function(x,i){return'<div class="card w"><div><h3>'+x[0]+'</h3><div class="vi">'+x[1]+'</div><div class="ex">'+x[2]+'</div></div><button class="say" data-s="'+i+'" aria-label="Listen">🔊</button></div>'}).join("")}
+ else if(S.tab=="advice"){h='<p class="hint">Dùng để khuyên ai đó nên làm gì. Sau cả 3 cấu trúc, dùng <b>động từ nguyên mẫu</b> (không chia, không thêm -ing).</p><div class="cols">'+G.map(function(g,gi){return'<div class="st"><b>'+g[0]+'</b><p class="hint" style="margin:0 0 4px">'+VG[gi]+"</p>"+g[1].map(function(s){return"<p>"+s+"</p>"}).join("")+"</div>"}).join("")+'</div><p class="hint" style="margin-top:12px">Phủ định: You should <mark>not</mark> be late. (Không nên đến muộn.)</p>'}
+ else if(S.tab=="res"){var tot=0,all=0;QS.forEach(function(q,i){tot+=S.sc[i];all+=q[2].length});
+  h='<div class="card"><b>'+S.name+'</b></div><div class="card"><div class="big">'+tot+" / "+all+'</div><table>'+QS.map(function(q,i){return"<tr><td>"+q[0]+" – "+q[1]+"</td><td><b>"+S.sc[i]+" / "+q[2].length+"</b></td><td>"+(S.fin[i]?"Done":"Not finished")+"</td></tr>"}).join("")+'</table><p class="hint" style="margin-top:10px">Your results are saved for your teacher.</p></div>'}
+ else{var k=+S.tab,qs=QS[k][2],i=S.qi[k];
+  if(S.fin[k]){h='<div class="card"><div class="big">'+S.sc[k]+" / "+qs.length+'</div><p>Quiz finished.</p><button class="btn" data-r="'+k+'">Try again</button></div>'}
+  else{var q=qs[i];h='<div class="bar"><i style="width:'+(i/qs.length*100)+'%"></i></div><div class="card"><div class="row"><span class="hint">'+QS[k][0]+" · "+(i+1)+" / "+qs.length+"</span>"+(q.say?'<button class="say" data-q="1" aria-label="Listen">🔊</button>':"")+'</div><div class="q">'+q.q+"</div>"+q.o.map(function(o,j){var c="";if(S.ans!==null){if(o==q.a)c=" ok";else if(j==S.ans)c=" no"}return'<button class="opt'+c+'" data-o="'+j+'"'+(S.ans!==null?" disabled":"")+">"+o+"</button>"}).join("")+(S.ans!==null?'<div class="row" style="margin-top:6px"><b style="color:var(--'+(q.o[S.ans]==q.a?"ok":"bad")+')">'+(q.o[S.ans]==q.a?"Correct!":"Not quite.")+'</b><button class="btn" data-n="1">'+(i+1==qs.length?"Finish":"Next")+"</button></div>":"")+"</div>"}}
+ m.innerHTML=h}
+document.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var d=b.dataset,k=+S.tab;
+ if(d.go){var v=document.getElementById("nm").value.trim();if(!v){document.getElementById("nm").focus();return}S.name=v;S.started=true;join()}
+ else if(d.t){var nm=document.getElementById("nm");if(nm)S.name=nm.value;S.tab=d.t;S.ans=null}
+ else if(d.s!==undefined){say(W[+d.s][0]);return}
+ else if(d.q){say(QS[k][2][S.qi[k]].say);return}
+ else if(d.o!==undefined){if(S.ans!==null)return;S.ans=+d.o;var q=QS[k][2][S.qi[k]];if(q.o[S.ans]==q.a)S.sc[k]++;send(k)}
+ else if(d.n){S.ans=null;S.qi[k]++;if(S.qi[k]>=QS[k][2].length){S.fin[k]=true;S.qi[k]=QS[k][2].length-1}}
+ else if(d.r!==undefined){var r=+d.r;S.run[r]++;S.qi[r]=0;S.sc[r]=0;S.fin[r]=false;S.ans=null}
+ view();window.scrollTo(0,0)});
+document.addEventListener("input",function(e){if(e.target.id=="nm")S.name=e.target.value});
+document.getElementById("rep").textContent=SHEET_URL?"Report to teacher: ON":"Report to teacher: OFF";
+view();
+</script>
+</body>
+</html>
